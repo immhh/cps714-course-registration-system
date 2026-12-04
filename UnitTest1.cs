@@ -51,7 +51,7 @@ namespace Sign_In_GUI.Tests
             CourseData.Enrollments.Clear();
         }
 
-        // temp xml saved 'C:\Users\joann\AppData\Local\Temp\Sign_In_GUI_tests\courses.xml'
+        
         private static void AddCourse(
         string code,
         string name,
